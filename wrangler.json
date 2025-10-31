@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-minima-site",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2025-10-01",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": ".output/public"
+  },
+  "compatibility_flags": ["nodejs_compat_v2"],
+  "workers_dev": true,
+}
