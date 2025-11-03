@@ -18,6 +18,18 @@ Make sure to install the dependencies:
 pnpm install
 ```
 
+Copy the example .env:
+
+```bash
+cp .env.example .env
+```
+
+Create a public API key for your site by going to Settings -> API Keys in the Minima application and add it to .env: 
+
+```
+NUXT_PUBLIC_MINIMA_PUBLIC_API_KEY=pub_abc123xyz987
+```
+
 ## Development Server
 
 Start the development server on `http://localhost:3000`:
